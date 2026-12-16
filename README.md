@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/jeremiepas/cypher-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremiepas/cypher-lite/actions/workflows/ci.yml)
 [![Hackage](https://img.shields.io/hackage/v/cypher-lite.svg)](https://hackage.haskell.org/package/cypher-lite)
+[![hackage.avionix](https://img.shields.io/endpoint?url=https%3A%2F%2Fgithub.com%2Fjeremiepas%2Fcypher-lite%2Freleases%2Flatest%2Fdownload%2Fhackage-avionix.json)](https://hackage.avionix.space/package/cypher-lite)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A parser for a subset of openCypher: MATCH, WHERE, RETURN and the write clauses.
